@@ -1,0 +1,7 @@
+{
+  "name": "AIparameter Pro_Max_e_scanstd_4.0.15b",
+  "description": "Update thêm chức năng (Next step: Nhận feedback từ QC và cải tiến tiếp)",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
